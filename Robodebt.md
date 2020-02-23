@@ -1,3 +1,7 @@
+## In the beginning...
+
+* https://www.theguardian.com/australia-news/2016/jun/28/welfare-and-pension-crackdown-will-reap-2bn-over-four-years-says-coalition
+
 ## Useful Resources
 
 * https://www.notmydebt.com.au/
