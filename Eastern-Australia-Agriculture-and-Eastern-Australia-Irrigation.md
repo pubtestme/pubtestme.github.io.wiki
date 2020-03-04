@@ -20,4 +20,6 @@
 * 2019-04-17: https://www.theguardian.com/australia-news/2019/apr/17/questions-over-companies-chosen-for-200m-of-murray-darling-water-buybacks
 * 2018-03-02: https://www.theguardian.com/environment/2018/mar/02/cotton-company-reaped-52m-windfall-in-sale-of-water-rights-to-government
 * 2018-02-12: https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;orderBy=customrank;page=0;query=Id%3A%22publications%2Ftabledpapers%2F59682649-2fa2-43b1-955f-ae16caecef45%22;rec=0;resCount=Default
+* 2017-10-27: https://www.theguardian.com/australia-news/2017/oct/27/government-likely-to-have-bought-ghost-water-in-78m-deal
+* 2017-10-26: https://www.theguardian.com/australia-news/2017/oct/26/78m-spent-on-darling-water-buyback-nearly-double-its-valuation
 * 2008-06-01: https://www.clw.csiro.au/publications/waterforahealthycountry/mdbsy/pdf/condamine-factsheet.pdf
