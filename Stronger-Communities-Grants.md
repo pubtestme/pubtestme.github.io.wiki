@@ -12,3 +12,9 @@ https://www.theguardian.com/australia-news/2020/feb/15/pms-assistant-minister-be
 https://www.theguardian.com/australia-news/2020/feb/05/morrison-staffer-who-helped-club-win-grant-caught-on-video-urging-crowd-to-vote-liberal
 
 https://www.theguardian.com/australia-news/2019/jun/19/coalition-awarded-14bn-in-grants-in-election-lead-up-half-without-an-open-tender-process
+
+## Opinion Pieces
+
+https://www.afr.com/politics/federal/why-sports-rorts-could-be-one-pork-barrel-too-many-20200228-p5459x
+
+https://www.afr.com/politics/federal/sports-rorts-breach-the-law-and-the-constitution-20200120-p53sxs
