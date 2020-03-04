@@ -1,6 +1,6 @@
 ## Link Dump
 
-https://twitter.com/lukehgomes/status/1234948916505804800?s=19
+https://www.theguardian.com/australia-news/2020/mar/04/stuart-robert-declared-link-to-local-bowls-club-in-2018-but-not-his-continuing-patronage-after-grant
 
 https://www.theguardian.com/australia-news/2020/feb/20/liberal-mp-lucy-wicks-denies-conflict-of-interest-over-grant-to-church-that-called-her-a-dear-friend
 
