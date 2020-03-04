@@ -7,7 +7,7 @@
 
 * 2020-02-26: https://www.theguardian.com/australia-news/2020/feb/26/government-to-spend-millions-buying-water-from-company-it-already-paid-80m
 * 2019-06-04: https://www.michaelwest.com.au/watergate-crew-the-regatta-of-mates-behind-australias-richest-water-deal/
-* 2019-05-14: https://www.michaelwest.com.au/watergate-ducking-and-dodging-more-questions-from-jommy-tee-and-ronni-salt/a
+* 2019-05-14: https://www.michaelwest.com.au/watergate-ducking-and-dodging-more-questions-from-jommy-tee-and-ronni-salt/
 * 2019-05-07: https://www.michaelwest.com.au/a-200pc-return-from-water-nice-work-if-you-can-get-it/
 * 2019-05-05: https://www.michaelwest.com.au/watergate-when-two-rights-do-make-a-wrong/
 * 2019-05-04: https://www.michaelwest.com.au/barnaby-joyce-angus-taylor-and-the-80-million-question/
