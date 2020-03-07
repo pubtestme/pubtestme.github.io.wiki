@@ -18,8 +18,6 @@ https://thenewdaily.com.au/news/national/2020/03/03/michael-pascoe-liberal-grant
 
 https://twitter.com/BelindaJones68/status/1220325261167583233?s=19 
 
-https://newmatilda.com/2019/09/12/exclusive-on-election-eve-pms-office-gave-15m-to-rich-party-donor-from-money-set-aside-to-tackle-black-poverty-2/ 
-
 https://twitter.com/alang/status/1228421493760987136?s=19 
 
 https://twitter.com/jommy_tee/status/1228486213973053441?s=19 
