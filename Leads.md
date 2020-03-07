@@ -65,3 +65,5 @@ https://twitter.com/tanya_plibersek/status/1235367446409814018?s=19
 https://twitter.com/jommy_tee/status/1235445088580337664?s=19
 
 https://twitter.com/lenoretaylor/status/1236028002502201344?s=19
+
+https://www.abc.net.au/news/2020-03-07/mildura-pilot-school-allegedly-funded-with-embezzled-china-loans/12032616
