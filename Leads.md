@@ -1,5 +1,3 @@
-https://twitter.com/BrettMasonNews/status/1234227056658894848?s=19
-
 https://twitter.com/lenoretaylor/status/1235310396531191808?s=19
 
 https://twitter.com/that_daffy/status/1234988105276391424?s=19
