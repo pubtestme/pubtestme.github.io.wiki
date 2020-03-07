@@ -16,8 +16,6 @@ https://thenewdaily.com.au/news/national/2020/03/03/michael-pascoe-liberal-grant
 
 ## Links
 
-https://twitter.com/OzPol_Critic/status/1231379793540571137 
-
 https://www.theguardian.com/australia-news/2019/jun/28/warren-mundine-approved-for-sky-news-government-grant-before-applying 
 
 https://twitter.com/TrudyMcIntosh/status/1232804862150111232?s=19 
