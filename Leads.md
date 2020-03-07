@@ -1,3 +1,1 @@
-https://twitter.com/lenoretaylor/status/1236028002502201344?s=19
-
 https://www.abc.net.au/news/2020-03-07/mildura-pilot-school-allegedly-funded-with-embezzled-china-loans/12032616
