@@ -1,5 +1,3 @@
-https://reneweconomy.com.au/queensland-energy-minister-deeply-concerned-over-coalition-plans-for-new-coal-generator-97627/
-
 https://twitter.com/karaschlegl/status/1212861755212197888?s=19
 
 https://twitter.com/BrettMasonNews/status/1234227056658894848?s=19
