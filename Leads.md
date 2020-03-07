@@ -1,5 +1,3 @@
-https://www.thesaturdaypaper.com.au/news/politics/2020/02/29/500m-fund-was-directed-key-liberals/15828948009450
-
 https://reneweconomy.com.au/queensland-energy-minister-deeply-concerned-over-coalition-plans-for-new-coal-generator-97627/
 
 https://twitter.com/karaschlegl/status/1212861755212197888?s=19
