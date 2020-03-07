@@ -16,8 +16,6 @@ https://thenewdaily.com.au/news/national/2020/03/03/michael-pascoe-liberal-grant
 
 ## Links
 
-https://www.theguardian.com/australia-news/2020/feb/27/prime-ministers-department-broke-the-law-delaying-foi-request-watchdog-finds
-
 https://twitter.com/10NewsFirst/status/1233277104235655168?s=19 
 
 https://twitter.com/SDHamiltonVIC/status/1228072409120399360?s=19 
