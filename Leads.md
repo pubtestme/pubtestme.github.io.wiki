@@ -16,8 +16,6 @@ https://thenewdaily.com.au/news/national/2020/03/03/michael-pascoe-liberal-grant
 
 ## Links
 
-https://twitter.com/BelindaJones68/status/1220325261167583233?s=19 
-
 https://twitter.com/jommy_tee/status/1228486213973053441?s=19 
 
 https://www.thesaturdaypaper.com.au/news/politics/2020/02/15/environment-grants-awarded-invitation-only/15816852009403?utm_source=tsp_website&utm_campaign=social_mobile_facebook&utm_medium=social_share 
