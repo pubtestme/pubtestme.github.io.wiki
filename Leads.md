@@ -16,10 +16,6 @@ https://thenewdaily.com.au/news/national/2020/03/03/michael-pascoe-liberal-grant
 
 ## Links
 
-https://amp.theguardian.com/australia-news/2020/feb/15/pms-assistant-minister-ben-morton-linked-to-clubs-awarded-more-than-38k-in-grants-scheme?CMP=share_btn_tw&__twitter_impression=true 
-
-https://www.theguardian.com/australia-news/2020/feb/18/labor-pursues-liberals-over-deleted-record-of-165000-donation-from-scott-morrison-ally?
-
 https://twitter.com/OzPol_Critic/status/1231379793540571137 
 
 https://www.theguardian.com/australia-news/2019/jun/28/warren-mundine-approved-for-sky-news-government-grant-before-applying 
