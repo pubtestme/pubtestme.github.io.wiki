@@ -1,5 +1,3 @@
-https://twitter.com/SDHamiltonVIC/status/1228072409120399360?s=19 
-
 https://theguardian.com/australia-news/2020/feb/28/coalition-ministers-kept-no-records-of-meeting-overturning-advice-and-awarding-5m-to-party-donor 
 
 https://www.thesaturdaypaper.com.au/news/politics/2020/02/29/500m-fund-was-directed-key-liberals/15828948009450
