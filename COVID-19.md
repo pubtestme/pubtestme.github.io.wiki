@@ -14,3 +14,4 @@ https://docs.google.com/document/d/1u5a5ersKBH6eG362atALrzuXo3zuZ70qrGomWVEC27U/
 
 https://twitter.com/covidsafewatch?s=09
 
+https://www.theguardian.com/australia-news/2020/jul/18/ruby-princess-inquiry-how-distractions-and-mistakes-led-to-a-catastrophic-covid-19-cluster
